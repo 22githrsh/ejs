@@ -7,8 +7,13 @@
 </head>
 <body>
     dashboard harsh
-   <h1> name:<%= student.name %></h1>
-   <h1> age:<%= student.age %></h1>
-   <h1> role:<%= student.role %></h1>
+     <h1>Name: <%= student.name %></h1>
+     <h1>age: <%= student.age %></h1>
+     <h1>role: <%= student.role %></h1>
+      <%if(student.marks>=40){%>
+         <h1>pass</h1>
+    <%} else{%>
+        <h1>fail</h1>
+    <%}%>
 </body>
 </html>

@@ -10,15 +10,14 @@ app.get("/about",(req, res)=>{
     res.render("about")
 })
 app.get("/dashboard",(req, res)=>{
-     
     const student = {
         name: "harsh",
-        age: "23",
-        role:"Software Developer"
+        age: "25",
+        role: "SDE",
+        marks:20,
     }
-
      res.render("dashboard",{
-       student: student
+        student: student
      })
 })
 
